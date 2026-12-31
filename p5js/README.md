@@ -2,7 +2,9 @@
 
 [`sketch.js`](sketch.js) finds your face with ml5 faceMesh, checks that you are near and that your eyes are open, picks a mood and sends it to the Arduino.
 
-## Run it
+**[Try it live](https://sneha-225.github.io/odd-couple/p5js/)** in Chrome or Edge on a laptop.
+
+## Run it on your own computer
 
 Web cameras only work from a real address, not from a double-clicked file.
 

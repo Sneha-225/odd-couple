@@ -6,6 +6,10 @@
 
 Come close and both shakers wake up, glow and turn to face you. Pick one up and the other one reacts. There is no face, no sound and no screen on the object, only movement and light.
 
+### [▶ Try it live in your browser](https://sneha-225.github.io/odd-couple/p5js/)
+
+No salt or pepper needed. Allow the camera, come close, then press **1** to pick up salt and **2** to pick up pepper. On screen you see the two light rings and how each one turns. Your camera picture stays on your computer.
+
 ## Why does this exist?
 
 Think of the things at home that talk to you. The microwave beeps. The phone buzzes. The car shouts until you put on the seatbelt. They all want your attention, and they want it **now**.
