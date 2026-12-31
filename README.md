@@ -6,7 +6,34 @@
 
 Come close and both shakers wake up, glow and turn to face you. Pick one up and the other one reacts. There is no face, no sound and no screen on the object, only movement and light.
 
-Group project, two weeks, November 2026. Theme: *Quiet Objects*, Digital and Physical Prototyping, Domus Academy.
+## Why does this exist?
+
+Think of the things at home that talk to you. The microwave beeps. The phone buzzes. The car shouts until you put on the seatbelt. They all want your attention, and they want it **now**.
+
+A **quiet object** doesn't. It sits in the corner of your eye, does its job, and speaks up only when it matters. It has no screen, no app and no notifications. It just behaves, and you understand.
+
+That was the challenge: **take an everyday object with no technology inside, and give it a temperament.**
+
+So who at home has a personality nobody ever noticed? Salt and pepper. They stand side by side at every meal. They look nothing alike. And every time, you reach for one and leave the other behind.
+
+**What if the one left behind minded?**
+
+That question became Odd Couple. Salt waits politely. Pepper does not. And because they never say a word, you read them the way you read people: by how they move.
+
+### The rules of the challenge
+
+| A quiet object must… | Odd Couple |
+|---|---|
+| start as an ordinary object | a salt and pepper set |
+| have a temperament | calm Salt, jealous Pepper |
+| react to a gesture | you look at them, or lift one |
+| answer without a screen | only movement and light |
+| keep its AI on the spot | your face is read on the laptop and never leaves it |
+| know when it isn't sure | it rests instead of guessing |
+
+### Where it was made
+
+Odd Couple was a two-week group project for **Digital and Physical Prototyping**, a course at Domus Academy in Milan, in November 2026. The course teaches how to make an idea real, fast: sketch it, wire it, code it, build it in cardboard, watch it fail, and build it again. This page keeps all of those steps, including the ones that failed.
 
 | Sketch | Real object |
 |---|---|

@@ -2,11 +2,13 @@
 
 ![first sketch](../images/sketch.jpg)
 
-## Why a temperament at all
+## Three shapes and a door
 
-On the first day of the course the class watched Heider and Simmel's film from 1944: three shapes and a door. Everyone in the room told the same story, about a bully and a couple. Movement alone was enough to see a character.
+The course began with no code at all, only a short film from 1944 by Heider and Simmel. Two triangles and a circle move around a box with a door. That is the whole film.
 
-So this object doesn't need a face or a screen. **How it moves is who it is.**
+Yet everyone in the room told the same story, about a bully and a couple. Nobody had said a word, and nothing on the screen had a face. The movement was enough.
+
+That became the idea behind Odd Couple: **how it moves is who it is.**
 
 ## Why salt and pepper
 
